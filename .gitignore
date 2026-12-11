@@ -1,0 +1,20 @@
+# Foundry build output and deployment records
+cache/
+out/
+broadcast/
+
+# Local secrets; keep the placeholder template trackable
+.env
+.env.*
+!.env.example
+
+# Private key and keystore files
+*.key
+*.pem
+*.keystore
+keystore/
+
+# IDE and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
